@@ -27,6 +27,9 @@ public class ReportBuilder {
 
     public String build() {
         // TODO: Return the final string representation
+
+
+
         return reportContent.toString().trim();
     }
 }

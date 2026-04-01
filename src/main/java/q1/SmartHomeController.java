@@ -9,6 +9,12 @@ public class SmartHomeController {
         device.playMusic();
 
     }
+    public void playMusic(){
+
+    }
+    public void setTemperature(int temperature){
+
+    }
 
     // TODO:
     // 1. Apply ISP:

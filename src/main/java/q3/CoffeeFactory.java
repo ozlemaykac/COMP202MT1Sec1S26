@@ -7,6 +7,16 @@ public class CoffeeFactory {
         // Return corresponding Coffee object:
         // "ESPRESSO", "LATTE", "CAPPUCCINO"
         // Throw IllegalArgumentException for invalid types
-        return null;
+
+        try{
+            if(caseequals.coffe("COFFE","LATTE", "CAPPUCINO"){
+                return
+            }
+            return Coffe;
+        }catch(Exception e){
+            throw new IllegalArgumentExceptiom();
+        }
+
+        return ;
     }
 }
